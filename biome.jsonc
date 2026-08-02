@@ -7,6 +7,10 @@
   ],
   "linter": {
     "rules": {
+      "a11y": {
+        "useValidAnchor": "warn",
+        "noSvgWithoutTitle": "info"
+      },
       "suspicious": {
         "noShadow": "warn"
       },
@@ -15,6 +19,15 @@
           "level": "warn",
           "options": {
             "style": "type"
+          }
+        },
+        "useFilenamingConvention": {
+          "level": "on",
+          "options": {
+            "strictCase": false,
+            "requireAscii": true,
+            "match": "%?(.+?)[.](.+)",
+            "filenameCases": ["PascalCase", "kebab-case", "export"]
           }
         }
       }
