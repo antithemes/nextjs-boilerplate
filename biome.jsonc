@@ -59,6 +59,14 @@
             "filenameCases": ["PascalCase", "kebab-case", "export"]
           }
         }
+      },
+      "complexity": {
+        "noExcessiveCognitiveComplexity": {
+          "level": "on",
+          "options": {
+            "maxAllowedComplexity": 25
+          }
+        }
       }
     }
   }
