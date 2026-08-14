@@ -1,8 +1,19 @@
-# [Project Name]
+# [Nextjs Boilerplate]
  
 A pnpm/Turborepo monorepo boilerplate for Next.js apps, with shadcn/ui
 components on Base UI primitives and Biome-based linting/formatting via
 Ultracite. Built to be reused as a starting template for future projects.
+
+## Using This Repo as a Template
+ 
+Scaffold a new project from this boilerplate — clones the full monorepo
+structure (root config included), not just a single app:
+ 
+```bash
+pnpm dlx create-turbo@latest -e https://github.com/antithemes/nextjs-boilerplate my-new-app
+cd my-new-app
+lefthook install
+```
  
 ## Tech Stack
  
