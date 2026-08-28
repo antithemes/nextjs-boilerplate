@@ -1,4 +1,5 @@
 pre-commit:
+  parallel: true
   jobs:
     - run: pnpm dlx ultracite fix
       glob:
@@ -10,3 +11,8 @@ pre-commit:
         - "**/*.jsonc"
         - "**/*.css"
       stage_fixed: true
+
+pre-push:
+  commands:
+    typecheck:
+      run: pnpm turbo check-types

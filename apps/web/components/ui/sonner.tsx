@@ -7,11 +7,10 @@ import {
   IconInfoCircle,
   IconLoader,
 } from "@tabler/icons-react";
-import { useTheme } from "next-themes";
 import { Toaster as Sonner, type ToasterProps } from "sonner";
 
 const Toaster = ({ ...props }: ToasterProps) => {
-  const { theme = "system" } = useTheme();
+  const theme = "system";
 
   return (
     <Sonner
@@ -31,7 +30,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
           "--normal-text": "var(--popover-foreground)",
         } as React.CSSProperties
       }
-      theme={theme as ToasterProps["theme"]}
+      theme={theme}
       toastOptions={{
         classNames: {
           toast: "cn-toast",
